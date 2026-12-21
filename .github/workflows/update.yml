@@ -55,7 +55,7 @@ jobs:
 
       - name: Update GitHub Release
         if: ${{ steps.update_repo.outputs.version }}
-        uses: softprops/action-gh-release@a06a81a03ee405af7f2048a818ed3f03bbf83c7b # v2
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3
         with:
           tag_name: ${{ steps.update_repo.outputs.version }}
           make_latest: true
